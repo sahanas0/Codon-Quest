@@ -1,0 +1,43 @@
+<!--This file is the quiz home page for the transcription/translation and
+build amino acids quizzes. It is the landing page where the user can choose
+which quiz to take and provides navigation between learning content and quizzes
+It displays the two quiz options and the nav bar where the user can go between home, 
+learn protein synthesis, and the quiz home-->
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="quizHome.css" />
+    <title>Quiz Home</title>
+  </head>
+  <body>
+    <!-- Creating an unordered list for navigation bar on the top of the page-->
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="codonQuest.html">Learn Protein Synthesis</a></li>
+      <li><a href="quizHome.html">Quiz Your Knowledge</a></li>
+    </ul>
+    <div class="container">
+      <!-- Image citation: https://www.pinterest.com/pin/649010996310337090/ -->    
+      <img src="questGif.gif" class="quest-gif" />
+      
+      <h2>Quiz Your Protein Synthesis Knowledge!</h2>
+      <h3>Choose Your Quiz:</h3>
+
+      <!-- Creating the buttons for the options for either build amino acids or transcription/translation quiz. 
+	        There are different questions for each quiz type. The logic is the same however, so we pass a 
+          "quizType" parameter to the quizGames.js file using localStorage to dynamically dispaly the 
+          correct questions for the quiz.-->
+      <div class="button-group">
+        <button class="quiz-btn" onclick="goToNextPage('transcriptionTranslation.html', 'knowledge')">
+          Transcription & Translation!
+        </button>
+        <button class="quiz-btn" onclick="goToNextPage('buildAminoAcids.html', 'amino')">
+          Build Amino Acids!
+        </button>
+        
+      </div>
+    </div>
+    <script src="quizHome.js"></script>
+  </body>
+</html>

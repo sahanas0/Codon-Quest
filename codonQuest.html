@@ -1,0 +1,58 @@
+<!--This file creates the Learn Protein Synthesis page. It helps users
+learn transcription and translation through an interactive diagram; when they
+click on an element cirlced in red, the information box updates to display 
+explanations about function. It also includes a navigation bar to move between
+Home, Learn Protein Synthesis, and Quiz pages. -->
+<!DOCTYPE html>  
+<html lang="en" dir="ltr">    
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="codonQuest.css" />
+    <title>Codon Quest</title>
+  </head>
+  <body>
+    <!-- Creating an unordered list for navigation.-->
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="codonQuest.html">Learn Protein Synthesis</a></li>
+      <li><a href="quizHome.html">Quiz Your Knowledge</a></li>
+      <li id="greeting"></li>
+    </ul>
+    <br />
+    <div id="table-format">
+      <!--image citation: https://www.genome.gov/genetics-glossary/DNA-Replication-->
+      <img src = "transcription.png" class = "transcription-img"/>
+
+      <!--image citation: https://www.cancer.gov/publications/dictionaries/genetics-dictionary/def/transcription-->
+      <img src = "translation.png" class = "translation-img"/>
+      <div id="element-button">
+        <!-- Creating buttons for all elements of the protein synthesis page-->
+        <button id="DNA" onclick="showElementInfo(0)"></button>
+        <button id="codon1" onclick="showElementInfo(1)"></button>
+        <button id="codon2" onclick="showElementInfo(1)"></button>
+        <button id="base-pair" onclick="showElementInfo(2)"></button>
+        <button id="nucleus" onclick="showElementInfo(3)"></button>
+        <button id="pre-mRNA" onclick="showElementInfo(4)"></button>
+        <button id="mRNA1" onclick="showElementInfo(5)"></button>
+        <button id="mRNA2" onclick="showElementInfo(5)"></button>
+        <button id="ribosome" onclick="showElementInfo(6)"></button>
+        <button id="polypeptide-chain" onclick="showElementInfo(7)"></button>
+        <button id="tRNA" onclick="showElementInfo(8)"></button>
+        <button id="amino-acid1" onclick="showElementInfo(9)"></button>
+        <button id="amino-acid2" onclick="showElementInfo(9)"></button>
+        <button id="amino-acid3" onclick="showElementInfo(9)"></button>
+      </div>
+      <div id="info">
+        <div id="element-info-box">
+          <!--placeholder for the info box - updates once user selects an element circled in red--> 
+          <h2>Click Things to Learn About Transcription & Translation!</h2>
+        </div>
+       
+      <!--Labeling each part of the diagram using paragraph tags-->
+      </div>
+      <p id="transcription-label">Transcription ⬆️</p>
+      <p id="translation-label">Translation ⬇️</p>
+    </div>
+    <script src="codonQuest.js"></script>
+  </body>
+</html>

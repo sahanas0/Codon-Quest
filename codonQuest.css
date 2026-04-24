@@ -1,0 +1,241 @@
+/*text for purple box on the side*/
+body {
+  font-size: 70px;  
+  text-align: center;
+  color: whitesmoke;
+  background-color: black;
+  font-family: San system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-weight: bold;
+}
+/*text for word that says 'transcription' with the arrow*/
+#transcription-label{
+  color: white;
+  z-index: 7;
+  position: absolute;
+  top: 270px;
+}
+/*text for word that says 'translation' with the arrow*/
+#translation-label{
+  color: white;
+  z-index: 7;
+  position: absolute;
+  top: 50px;
+  left: 630px;
+}
+/*Nav bar CSS reference from W3 schools: https://www.w3schools.com/css/css_navbar_horizontal.asp*/      
+ul {
+  font-size: 30px;
+
+  /* removing the bullet points from the list */
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: whitesmoke;
+  display: flex;
+  align-items: center;
+}
+
+/*css for individual parts of the header*/
+ul li a {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+}
+/*the Hi, *name* greeting on the top right corner*/
+#greeting {
+  margin-left: auto;
+  margin-right: 50px;
+  color: black;
+  font-size: 30px;
+  white-space: nowrap;
+}
+/*extra graphics for the heading, when you hover over the buttons, it will turn black*/
+ul li a:hover {
+  background-color: #111111;
+}
+
+/*For the transparent buttons that go over the image parts
+red border is so that the user knows where to click to get the item info*/
+button{
+  background-color: transparent;
+  border-color: red;
+  border-radius: 100px;
+}
+/* All of the id for the button placements on top of the images*/
+#DNA {
+  position: absolute;
+  top: -18px;
+  left: 25px;
+  width: 135px;
+  height: 77px;
+  z-index: 5;
+}
+#codon1 {
+  position: absolute;
+  top: 20px;
+  left: 210px;
+  width: 62px;
+  height: 35px;
+  z-index: 5;
+}
+#base-pair {
+  position: absolute;
+  top: 10px;
+  left: 275px;
+  width: 30px;
+  height: 65px;
+  z-index: 5;
+}
+#nucleus {
+  position: absolute;
+  top: -70px;
+  left: 20px;
+  width: 730px;
+  height: 350px;
+  border-radius: 10px;
+  border-bottom-left-radius: 3000px;
+  border-bottom-right-radius: 10500px;
+  z-index: 4;
+}
+#pre-mRNA {
+  position: absolute;
+  top: 60px;
+  left: 75px;
+  width: 130px;
+  height: 35px;
+  z-index: 5;
+  transform: rotate(-30deg);
+}
+#mRNA1 {
+  position: absolute;
+  top: 135px;
+  left: 100px;
+  width: 200px;
+  height: 35px;
+  z-index: 5;
+  transform: rotate(-20deg);
+}
+#ribosome {
+  position: absolute;
+  top: 250px;
+  left: 670px;
+  width: 220px;
+  height: 170px;
+  border-radius: 100px;
+  z-index: 4;
+}
+#polypeptide-chain {
+  position: absolute;
+  top: 200px;
+  left: 650px;
+  width: 140px;
+  height: 35px;
+  z-index: 5;
+  transform: rotate(30deg);
+  border-radius: 100px;
+}
+#tRNA {
+  position: absolute;
+  top: 300px;
+  left: 500px;
+  width: 200px;
+  height: 55px;
+  z-index: 5;
+  transform: rotate(70deg);
+  border-radius: 100px;
+}
+#amino-acid1 {
+  position: absolute;
+  top: 225px;
+  left: 960px;
+  width: 35px;
+  height: 35px;
+  z-index: 6;
+}
+#amino-acid2 {
+  position: absolute;
+  top: 278px;
+  left: 787px;
+  width: 35px;
+  height: 35px;
+  z-index: 6;
+}
+#amino-acid3 {
+  position: absolute;
+  top: 238px;
+  left: 548px;
+  width: 35px;
+  height: 35px;
+  z-index: 6;
+
+}
+#mRNA2 {
+  position: absolute;
+  top: 255px;
+  left: 150px;
+  width: 120px;
+  height: 32px;
+  z-index: 5;
+  transform: rotate(60deg);
+}
+#codon2 {
+  position: absolute;
+  top: 420px;
+  left: 735px;
+  width: 65px;
+  height: 40px;
+  z-index: 5;
+}
+
+.transcription-img {
+  position: absolute;
+  top: -70px;
+  left: 20px;
+  width: 730px;
+  z-index: 1;
+}
+
+.translation-img {
+  position: absolute;
+  top: 180px;
+  left: 550px;
+  z-index: 1;
+}
+
+/* putting in information for the element information box*/ 
+#element-info-box {
+  position: absolute; /*position won't change if the window size is changed*/
+  color: black;
+  background-color: rgb(223, 197, 254);
+  font-size: 25px;
+  border: solid black;
+  border-radius: 20px;
+  width: 350px;
+  height: 450px;
+  top: 0;
+  left: 1000px;
+  float: center;
+  margin: 0px 0px 0px 20px;
+  padding: 20px 10px 20px 10px;
+}
+
+p {
+  /*css for paragraph, making sure it's in the correct spot*/
+  color: black;
+  font-size: 50px;
+  width: 400px;
+  height: 50px;
+  top: 0;
+}
+
+/*'Learn Protein Synthesis' page css, just encases the images, the transparent
+buttons placed over the images, the info box on the side, and the 'translation'
+and 'transcription' pointers in the bottom left corner*/
+#table-format {
+  display: flex;
+  flex-direction: row; /*put items left-right instead of up-down*/
+  align-items: flex-start; /*aligns items at same vertical height*/
+  gap: 10px;
+  position: absolute;
+}

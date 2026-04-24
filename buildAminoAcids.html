@@ -1,0 +1,33 @@
+<!--
+This program prints the amino acids game. It shows the questions and options.  
+We got inspiration for this outline from CodePicker on Medium:   
+https://medium.com/@codepicker57/building-an-interactive-quiz-with-html-css-and-javascript-efe9bd8129e2   
+The code displays one question at a time and shows a reference image. 
+In this file specifically, we modified their code by removing the submit button and instead go directly to
+the win/lose page based on their results. 
+-->
+
+<!DOCTYPE html>
+
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="quizGame.css" />
+    <title>Build Amino Acids</title>
+  </head>
+  <body>
+    <!--Main quiz container-->
+    <div id="quiz">
+      <!--Section that holds the question text and reference image-->
+      <div id="questionAndReference">
+        <!--Question text will be inserted here dynamically through quizGames.js-->
+        <h2 id="question"></h2>
+        <!--Reference image for codon mapping-->
+        <img src="aminoacid.png" id="amino-img" />
+      </div>
+      <!--Container where answer choice buttons are generated-->
+      <div id="options"></div>
+    </div>
+    <script src="quizGames.js"></script>
+  </body>
+</html>

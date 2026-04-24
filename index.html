@@ -1,0 +1,51 @@
+<!-- 
+This program is the landing/starting page of the Codon Quest website. It contains the webpage title, images of DNA strands and codons, 
+a textbox for the user to enter their name, and a button to lead them to the learning page.  
+-->
+
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="index.css" />
+    <title>CODON QUEST!</title>
+  </head>
+  <body>
+    <div id="page1-format">
+      <!--image citation: https://www.genome.gov/genetics-glossary/DNA-Replication-->
+      <img src="primeStrands.png" class="image-two" />
+      <div id="format-center">
+        <p id="p-smallFont">Welcome to:</p>
+        <p id="p-bigFont">CODON QUEST!</p>
+
+        <!--Input field for user to enter their name-->
+
+        <div id="input-box">
+          <input
+            id="enterNameBox"
+            type="text"
+            placeholder="Enter your name..."
+          />
+
+          <!--Button to continue to codon quest page-->
+          <button id="continue" onclick="goToNextPage('codonQuest.html')">
+            Learn Protein Synthesis
+          </button>
+        </div>
+      </div>
+      <!--image citation: https://commons.wikimedia.org/wiki/File:DNA_replication_split_horizontal.svg-->
+      <img src="codonStrands.png" class="image-one" />
+    </div>
+    <div id="dna-row">
+      <!--image citation: https://www.legacytree.com/blog/the-who-what-where-and-why-of-genetic-genealogy-testing-->
+      <img src="blueDNA.png" class="image-three" />
+
+      <!--image citation: https://www.legacytree.com/blog/the-who-what-where-and-why-of-genetic-genealogy-testing-->
+      <img src="flippedBlueDNA.png" class="image-three" />
+
+      <!--image citation: https://www.legacytree.com/blog/the-who-what-where-and-why-of-genetic-genealogy-testing-->
+      <img src="blueDNA.png" class="image-three" />
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
